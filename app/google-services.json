@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "642429483220",
+    "project_id": "dorkar-e34fa",
+    "storage_bucket": "dorkar-e34fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:642429483220:android:1edc25576006e283bce341",
+        "android_client_info": {
+          "package_name": "com.example.dorkar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkSDCh4QxYciUzLlDWnNqWRZqLTFHeGjw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
